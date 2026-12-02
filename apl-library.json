@@ -1,0 +1,18 @@
+{
+  "name": "gymnasium",
+  "version": "1.0.0",
+  "title": "مكتبة gymnasium للغة APL",
+  "description": "بيئات التعلم المعزز. كلمات عربية للغة APL تلف حزمة gymnasium.",
+  "entry": "gymnasium_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gymnasium"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gymnasium"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gymnasium"
+}
